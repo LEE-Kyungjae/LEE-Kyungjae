@@ -30,9 +30,41 @@
 
 **라플라스의 악마**는 우리가 어디까지 예측할 수 있을지 알아보는 프로젝트입니다.
 
-[**가현**](https://github.com/LEE-Kyungjae/gahyeon)을 만들면서 사람다운 AI는 어떤 모습일지 고민합니다.
+<a href="https://github.com/LEE-Kyungjae/gahyeon">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/gahyeon-mobile-dark.png">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/gahyeon-mobile-light.png">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/gahyeon-desktop-dark.png">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/gahyeon-desktop-light.png">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/gahyeon-mobile-dark.webp">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/gahyeon-mobile-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-mockups/gahyeon-desktop-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-mockups/gahyeon-desktop-light.webp">
+    <img src="./assets/project-mockups/gahyeon-desktop-light.webp" alt="가현: 사람다운 AI는 어떤 모습일지 고민합니다. 가현이 보이는 Looking Glass Go 콘셉트 목업." width="100%">
+  </picture>
+</a>
 
-[**팔라메데스**](https://github.com/LEE-Kyungjae/Palamedes)에서는 AI가 스스로 할 일을 찾을 수 있을지 실험합니다.
+<a href="https://github.com/LEE-Kyungjae/Palamedes">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/palamedes-mobile-dark.png">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/palamedes-mobile-light.png">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/palamedes-desktop-dark.png">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/palamedes-desktop-light.png">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/palamedes-mobile-dark.webp">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/palamedes-mobile-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-mockups/palamedes-desktop-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-mockups/palamedes-desktop-light.webp">
+    <img src="./assets/project-mockups/palamedes-desktop-light.webp" alt="팔라메데스: AI가 스스로 할 일을 찾을 수 있을지 실험합니다. 아이폰 모바일 UI 콘셉트." width="100%">
+  </picture>
+</a>
+
+<details>
+<summary>이미지 출처</summary>
+
+Looking Glass 목업과 팔라메데스 모바일 화면은 AI로 제작한 콘셉트입니다.
+iPhone 3D 모델은 [Ibrahim.Bhl의 Iphone 17 pro](https://skfb.ly/pzYOR), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)입니다. 화면 교체, 재질과 구도 조정, 부유 애니메이션을 적용했습니다.
+
+</details>
 
 <br />
 
