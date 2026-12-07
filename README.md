@@ -32,29 +32,29 @@
 
 <a href="https://github.com/LEE-Kyungjae/gahyeon">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/gahyeon-mobile-dark.png">
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/gahyeon-mobile-light.png">
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/gahyeon-desktop-dark.png">
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/gahyeon-desktop-light.png">
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/gahyeon-mobile-dark.webp">
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/gahyeon-mobile-light.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-mockups/gahyeon-desktop-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-mockups/gahyeon-desktop-light.webp">
-    <img src="./assets/project-mockups/gahyeon-desktop-light.webp" alt="가현을 만들면서 사람다운 AI는 어떤 모습일지 고민합니다. 가현이 보이는 Looking Glass Go 콘셉트 목업." width="100%">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/gahyeon-mobile-dark.png?v=cute-copy-v4">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/gahyeon-mobile-light.png?v=cute-copy-v4">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/gahyeon-desktop-dark.png?v=cute-copy-v4">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/gahyeon-desktop-light.png?v=cute-copy-v4">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/gahyeon-mobile-dark.webp?v=cute-copy-v4">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/gahyeon-mobile-light.webp?v=cute-copy-v4">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-mockups/gahyeon-desktop-dark.webp?v=cute-copy-v4">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-mockups/gahyeon-desktop-light.webp?v=cute-copy-v4">
+    <img src="./assets/project-mockups/gahyeon-desktop-light.webp?v=cute-copy-v4" alt="가현을 만들면서 사람다운 AI는 어떤 모습일지 고민합니다. 가현이 보이는 Looking Glass Go 콘셉트 목업." width="100%">
   </picture>
 </a>
 
 <a href="https://github.com/LEE-Kyungjae/Palamedes">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/palamedes-mobile-dark.png">
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/palamedes-mobile-light.png">
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/palamedes-desktop-dark.png">
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/palamedes-desktop-light.png">
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/palamedes-mobile-dark.webp">
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/palamedes-mobile-light.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-mockups/palamedes-desktop-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-mockups/palamedes-desktop-light.webp">
-    <img src="./assets/project-mockups/palamedes-desktop-light.webp" alt="팔라메데스에서는 AI가 스스로 할 일을 찾을 수 있을지 실험합니다. 아이폰 모바일 UI 콘셉트." width="100%">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/palamedes-mobile-dark.png?v=cute-copy-v4">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/palamedes-mobile-light.png?v=cute-copy-v4">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/palamedes-desktop-dark.png?v=cute-copy-v4">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/palamedes-desktop-light.png?v=cute-copy-v4">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/project-mockups/palamedes-mobile-dark.webp?v=cute-copy-v4">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/palamedes-mobile-light.webp?v=cute-copy-v4">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-mockups/palamedes-desktop-dark.webp?v=cute-copy-v4">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-mockups/palamedes-desktop-light.webp?v=cute-copy-v4">
+    <img src="./assets/project-mockups/palamedes-desktop-light.webp?v=cute-copy-v4" alt="팔라메데스에서는 AI가 스스로 할 일을 찾을 수 있을지 실험합니다. 아이폰 모바일 UI 콘셉트." width="100%">
   </picture>
 </a>
 
