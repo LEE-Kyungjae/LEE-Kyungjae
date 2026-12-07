@@ -1,6 +1,7 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sunset-workshop-poster.png">
-  <img src="./assets/sunset-workshop.webp" alt="노을이 드는 작업실" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sunset-workshop-retina-poster.png">
+  <source media="(max-width: 600px)" srcset="./assets/sunset-workshop-960-v2.webp">
+  <img src="./assets/sunset-workshop-1600-v2.webp" alt="노을이 드는 작업실" width="100%">
 </picture>
 
 # 안녕하세요, 이경재입니다.
