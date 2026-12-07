@@ -30,9 +30,9 @@
 
 **라플라스의 악마**는 우리가 어디까지 예측할 수 있을지 알아보는 프로젝트입니다.
 
-**[가현](https://github.com/LEE-Kyungjae/gahyeon)**을 만들면서 사람다운 AI는 어떤 모습일지 고민합니다.
+[**가현**](https://github.com/LEE-Kyungjae/gahyeon)을 만들면서 사람다운 AI는 어떤 모습일지 고민합니다.
 
-**[팔라메데스](https://github.com/LEE-Kyungjae/Palamedes)**에서는 AI가 스스로 할 일을 찾을 수 있을지 실험합니다.
+[**팔라메데스**](https://github.com/LEE-Kyungjae/Palamedes)에서는 AI가 스스로 할 일을 찾을 수 있을지 실험합니다.
 
 <br />
 
