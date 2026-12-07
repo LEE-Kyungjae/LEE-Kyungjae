@@ -40,7 +40,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/gahyeon-mobile-light.webp">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/project-mockups/gahyeon-desktop-dark.webp">
     <source media="(prefers-color-scheme: light)" srcset="./assets/project-mockups/gahyeon-desktop-light.webp">
-    <img src="./assets/project-mockups/gahyeon-desktop-light.webp" alt="가현: 사람다운 AI는 어떤 모습일지 고민합니다. 가현이 보이는 Looking Glass Go 콘셉트 목업." width="100%">
+    <img src="./assets/project-mockups/gahyeon-desktop-light.webp" alt="가현을 만들면서 사람다운 AI는 어떤 모습일지 고민합니다. 가현이 보이는 Looking Glass Go 콘셉트 목업." width="100%">
   </picture>
 </a>
 
@@ -54,7 +54,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/project-mockups/palamedes-mobile-light.webp">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/project-mockups/palamedes-desktop-dark.webp">
     <source media="(prefers-color-scheme: light)" srcset="./assets/project-mockups/palamedes-desktop-light.webp">
-    <img src="./assets/project-mockups/palamedes-desktop-light.webp" alt="팔라메데스: AI가 스스로 할 일을 찾을 수 있을지 실험합니다. 아이폰 모바일 UI 콘셉트." width="100%">
+    <img src="./assets/project-mockups/palamedes-desktop-light.webp" alt="팔라메데스에서는 AI가 스스로 할 일을 찾을 수 있을지 실험합니다. 아이폰 모바일 UI 콘셉트." width="100%">
   </picture>
 </a>
 
